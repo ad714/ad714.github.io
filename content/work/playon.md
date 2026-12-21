@@ -10,9 +10,14 @@ line: A FIFA World Cup 2026 prediction game I designed, shipped and operated alo
 stack: React 19, React Router 7, Vite, Supabase (Postgres, RLS, Deno Edge Functions), Vercel
 image: playon-umami.jpg
 imageLabel: Umami analytics for PlayON, 2026. 8.41k visitors, 13.2k visits, 94.4k views, 20% bounce rate, 4 minutes 45 seconds average visit.
+screen: playon-linkedin.webp
+screenHref: https://www.linkedin.com/posts/arunad714_for-the-last-month-271-people-lived-inside-activity-7488306670826217473-yDHK
+screenLabel: My LinkedIn post wrapping up PlayON, with the month in numbers, what it taught me and analytics screenshots.
 links:
   - label: Final standings
     href: https://play-on-xi.vercel.app
+  - label: LinkedIn post
+    href: https://www.linkedin.com/posts/arunad714_for-the-last-month-271-people-lived-inside-activity-7488306670826217473-yDHK
 ---
 
 ## What it was

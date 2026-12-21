@@ -46,7 +46,7 @@
 				<project.component />
 			</article>
 			{#if project.screen}
-				<a class="phone" href={project.links[0].href}><img src="{assets}/media/{project.screen}" alt={project.screenLabel} width="560" height="1525" loading="lazy" /></a>
+				<a class="phone" href={project.screenHref}><img src="{assets}/media/{project.screen}" alt={project.screenLabel} loading="lazy" /></a>
 			{/if}
 		</div>
 

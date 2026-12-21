@@ -2,7 +2,6 @@
 	import { assets } from '$app/paths';
 	import Top from '$lib/Top.svelte';
 	import Seo from '$lib/Seo.svelte';
-	import { formatDate } from '$lib/content.js';
 	import resume from '$lib/resume.json';
 
 	const summary = resume.sections.find((s) => s.title === 'Summary').entries[0].title;
@@ -16,7 +15,7 @@
 	<section class="intro">
 		<h1>Resume</h1>
 		<p>{summary}</p>
-		<p class="pdf"><a class="dl" href="{assets}/ArunBM_Resume.pdf" download>Download the PDF</a><span>Updated {formatDate(resume.updated)}</span></p>
+		<p class="pdf"><a class="dl" href="{assets}/ArunBM_Resume.pdf" download>Download the PDF</a></p>
 	</section>
 </Top>
 
@@ -58,7 +57,6 @@
 	.pdf { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
 	.dl { display: inline-block; background: #fff; color: #000; font-weight: 700; padding: 12px 18px; border-radius: 4px; transition: background-color 200ms var(--ease); }
 	.dl:hover { background: #d9d9d9; }
-	.pdf span { font-size: 14px; }
 	.entry { padding: 20px 0; border-top: 1px solid var(--line); }
 	.entry header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; align-items: baseline; }
 	.entry h3 { font: 500 1.25rem/1.2 var(--display); }

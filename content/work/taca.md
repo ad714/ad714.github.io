@@ -4,7 +4,7 @@ rank: 3
 dates: Nov 2026 to now
 role: built and run alone, for the OCL cricket community
 proof: '144'
-proofLabel: players, 3,438 matches
+proofLabel: players, 3,438 matches, as of 20 Dec 2026
 headline: 36,702 balls bowled, 84 series.
 line: Kerala's OCL groups play cricket with two numbers per ball. TACA umpires the match inside Telegram and Eden keeps every scorecard, stat and leaderboard.
 stack: Python, FastAPI, SQLite, Telegram Bot API, Svelte 5 (PWA), Oracle Cloud

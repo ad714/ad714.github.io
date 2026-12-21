@@ -134,7 +134,7 @@
 					],
 					"items": [
 						{
-							"text": "Built and run TACA, a Telegram bot that auto-umpires digit hand-cricket for Kerala cricket groups (solo vs the bot, 1v1, group, series). Simple on the surface; underneath, a full match state machine (toss, innings, overs, super overs) snapshotted to SQLite so a restart never loses a live game. 110 users in its first weeks, 53% next-day retention, about 8 games each.",
+							"text": "Built and run TACA, a Telegram bot that auto-umpires digit hand-cricket for Kerala cricket groups (solo vs the bot, 1v1, group, series). Simple on the surface; underneath, a full match state machine (toss, innings, overs, super overs) snapshotted to SQLite so a restart never loses a live game. 186 players and 3,438 completed matches by Dec 2026, with 53% next-day retention in its first weeks.",
 							"date": "",
 							"detail": ""
 						},

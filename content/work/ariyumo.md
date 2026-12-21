@@ -9,6 +9,7 @@ proof: 526K
 proofLabel: Instagram views in seven weeks
 headline: 315K views on one reel, 780 followers.
 screen: ariyumo-instagram.webp
+screenHref: https://www.instagram.com/ariyumo.official/reels/
 screenLabel: All 28 ariyumo.official reels on Instagram with their view counts, 22 Dec 2026.
 line: Kerala news, facts and myths explained in Malayalam in about a minute, made by a video pipeline I built.
 stack: Python, Playwright, Gemini TTS, ffmpeg, NumPy, Whisper, yt-dlp
