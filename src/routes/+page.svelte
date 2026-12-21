@@ -94,7 +94,7 @@
 		<nav class="elsewhere" aria-label="More">
 			{#if live.builds}<a class="comp" href="{base}/builds/"><b>Extras</b><span>A news channel and the pipeline behind it</span></a>{/if}
 			{#if live.log}<a class="comp" href="{base}/log/"><b>Log</b><span>Films, food and cricket, ball by ball</span></a>{/if}
-			<a class="inv" href="{base}/resume/"><b>Resume</b><span>Updated {formatDate(resume.updated)}</span></a>
+			<a class="inv" href="{base}/resume/"><b>Resume</b></a>
 		</nav>
 	</div>
 </main>

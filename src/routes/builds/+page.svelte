@@ -22,7 +22,7 @@
 			{#each builds as build, i}
 				<li class="stub {i === 0 ? 'inv' : 'comp'}">
 					<div class="body">
-						<h2>{#if build.extra}<a href="{base}/work/{build.slug}/">{build.title}</a>{:else}{build.title}{/if}</h2>
+						<h2>{#if build.extra}<a href="{base}/work/{build.slug}/">{build.title}</a>{:else if build.href}<a href={build.href}>{build.title}</a>{:else}{build.title}{/if}</h2>
 						<p>{build.line}</p>
 						<span class="st">{build.stack}</span>
 					</div>
