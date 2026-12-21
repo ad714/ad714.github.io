@@ -14,7 +14,7 @@ line: Kerala news, facts and myths explained in Malayalam in about a minute, mad
 stack: Python, Playwright, Gemini TTS, ffmpeg, NumPy, Whisper, yt-dlp
 links:
   - label: Instagram
-    href: https://www.instagram.com/ariyumo.official/
+    href: https://www.instagram.com/ariyumo.official/reels/
   - label: YouTube
     href: https://www.youtube.com/@ariyumo.official
 ---
