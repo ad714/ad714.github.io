@@ -7,9 +7,10 @@
 
 	const kollamTime = () =>
 		new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Kolkata' });
-	let time = $state(kollamTime());
+	let time = $state('');
 
 	$effect(() => {
+		time = kollamTime();
 		const timer = setInterval(() => (time = kollamTime()), 15000);
 		return () => clearInterval(timer);
 	});
@@ -23,7 +24,7 @@
 <header class="band">
 	<div class="wrap">
 		<div class="top">
-			<a class="home" href="{base}/" aria-label="{site.name}, home"><span class="mark" aria-hidden="true">{site.mark}</span><span class="clock">Kollam, <time>{time}</time> IST</span></a>
+			<a class="home" href="{base}/" aria-label="{site.name}, home"><span class="mark" aria-hidden="true">{site.mark}</span>{#if time}<span class="clock">Kollam, <time>{time}</time> IST</span>{/if}</a>
 			<nav aria-label="Main">
 				{#each site.nav as [label, href]}
 					<a href="{base}{href}" aria-current={current(href) ? 'page' : undefined}>{label}</a>

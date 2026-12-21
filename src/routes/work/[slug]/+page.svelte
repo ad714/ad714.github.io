@@ -12,6 +12,7 @@
 
 <Top>
 	<section class="intro">
+		<a class="back" href={project.extra ? `${base}/builds/` : `${base}/#projects`}>Back</a>
 		<p class="meta">{project.dates}, {project.role}</p>
 		<h1>{project.title}</h1>
 		<p class="line">{project.line}</p>
@@ -51,6 +52,7 @@
 <style>
 	.intro { padding: 36px 0 52px; }
 	.wm.small { top: 20px; right: -200px; font-size: clamp(10rem, 30vw, 24rem); }
+	.back { display: inline-block; padding: 6px 0; margin-bottom: 18px; color: var(--band-muted); text-decoration: underline; text-underline-offset: 4px; }
 	.meta { color: var(--band-muted); font-size: 15px; }
 	h1 { font: 700 clamp(2.8rem, 1.2rem + 7vw, 6.4rem)/0.9 var(--display); letter-spacing: -0.03em; margin: 10px 0 0 -0.04em; }
 	.line { margin-top: 18px; max-width: 46ch; color: var(--band-muted); font-size: 1.1rem; }

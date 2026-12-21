@@ -30,7 +30,16 @@
 </Top>
 
 <main id="main">
-	<div class="wrap">
+	<nav class="wrap hub" aria-label="Sections">
+		<a class="inv" href="#projects"><b>Projects</b><span>{work.length}</span></a>
+		<a class="comp" href="#snapshare"><b>At Snapshareai</b></a>
+		<a class="comp" href="#skills"><b>Works with</b></a>
+		{#if live.builds}<a class="comp" href="{base}/builds/"><b>Extras</b></a>{/if}
+		<a class="comp" href="{base}/resume/"><b>Resume</b></a>
+	</nav>
+
+	<div class="wrap panel" id="projects">
+		<a class="back" href="#">Back</a>
 		<div class="wm" aria-hidden="true" style="top: 40px; right: -140px">{work[0].proof}</div>
 		<h2 class="sec">Top order</h2>
 		<div class="head" aria-hidden="true"><span></span><span>Project</span><span>Proof</span><span>What it took</span></div>
@@ -48,7 +57,8 @@
 		</ol>
 	</div>
 
-	<div class="wrap">
+	<div class="wrap panel" id="snapshare">
+		<a class="back" href="#">Back</a>
 		<div class="wm" aria-hidden="true" style="top: 60px; left: -200px">3</div>
 		<h2 class="sec">At Snapshareai</h2>
 		<div class="snap">
@@ -62,7 +72,8 @@
 		</div>
 	</div>
 
-	<div class="wrap">
+	<div class="wrap panel" id="skills">
+		<a class="back" href="#">Back</a>
 		<h2 class="sec">Works with</h2>
 		<div class="skills">
 			{#each skills as [label, value]}
@@ -142,6 +153,17 @@
 	.elsewhere a:hover b { translate: 4px 0; }
 	.elsewhere span { color: var(--muted); font-size: 15px; }
 
+	.hub, .back { display: none; }
+	@media (max-width: 719px) {
+		.hub { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+		.hub a { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; min-height: 104px; padding: 18px; }
+		.hub a:first-child { grid-column: 1 / -1; }
+		.hub b { font: 500 1.25rem/1.1 var(--display); }
+		.hub span { font: 700 2.4rem/1 var(--display); }
+		.panel:not(:target), main:has(.panel:target) .hub, .elsewhere { display: none; }
+		:global(body:has(.panel:target)) .hero { display: none; }
+		.back { display: inline-block; padding: 10px 0; margin-bottom: 8px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
+	}
 	@media (min-width: 720px) {
 		.role { grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; }
 		.snap { grid-template-columns: 5fr 7fr; gap: 24px; }
