@@ -7,7 +7,9 @@ dates: Nov 2026 to now
 role: my own Malayalam news channel
 proof: 526K
 proofLabel: Instagram views in seven weeks
-headline: 315K views on one reel, 773 followers.
+headline: 315K views on one reel, 780 followers.
+screen: ariyumo-instagram.webp
+screenLabel: All 28 ariyumo.official reels on Instagram with their view counts, 22 Dec 2026.
 line: Kerala news, facts and myths explained in Malayalam in about a minute, made by a video pipeline I built.
 stack: Python, Playwright, Gemini TTS, ffmpeg, NumPy, Whisper, yt-dlp
 links:
@@ -22,7 +24,7 @@ links:
 From 1 Nov to 19 Dec 2026, read from the Instagram grid:
 
 - 27 reels posted, 526K views in total.
-- 773 Instagram followers.
+- 780 Instagram followers by 22 Dec.
 - Best reel: the Sabarimala virtual queue guide, 315K views, 13K likes, 801 comments.
 - Every reel also goes to YouTube Shorts and Facebook.
 

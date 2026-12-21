@@ -41,9 +41,14 @@
 			<img class="media wide" src="{assets}/media/{project.image}" alt={project.imageLabel} loading="lazy" />
 		{/if}
 
-		<article class="prose">
-			<project.component />
-		</article>
+		<div class="body" class:split={project.screen}>
+			<article class="prose">
+				<project.component />
+			</article>
+			{#if project.screen}
+				<a class="phone" href={project.links[0].href}><img src="{assets}/media/{project.screen}" alt={project.screenLabel} width="560" height="1525" loading="lazy" /></a>
+			{/if}
+		</div>
 
 		{#if data.next}<a class="next comp" href="{base}/work/{data.next.slug}/"><span>Next in the top order</span><b>{data.next.title}</b></a>{/if}
 	</div>
@@ -67,12 +72,18 @@
 	.links a:hover { text-decoration-thickness: 2px; }
 	.media { width: 100%; max-width: 380px; margin-top: 40px; border-radius: 4px; background: #000; }
 	.media.wide { max-width: none; }
-	.prose { margin-top: 48px; }
+	.body { display: grid; gap: 40px; margin-top: 48px; }
+	.phone { order: -1; justify-self: center; width: min(320px, 100%); height: min(600px, 75vh); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; border: 8px solid #1c1c1c; border-radius: 32px; background: #0c0f14; }
+	.phone img { display: block; width: 100%; height: auto; }
 	.next { display: grid; gap: 4px; margin-top: 80px; padding: 22px 24px; transition: background-color 200ms var(--ease); }
 	.next:hover { background: var(--comp-hover); }
 	.next span { color: var(--muted); font-size: 15px; }
 	.next b { font: 500 1.6rem var(--display); transition: translate 200ms var(--ease); }
 	.next:hover b { translate: 4px 0; }
+	@media (min-width: 900px) {
+		.split { grid-template-columns: minmax(0, 1fr) 320px; gap: 56px; align-items: start; }
+		.phone { order: 0; position: sticky; top: 24px; }
+	}
 	@media (min-width: 720px) {
 		.facts { grid-template-columns: 5fr 7fr; gap: 24px; }
 	}
