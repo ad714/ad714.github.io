@@ -4,7 +4,7 @@ export const site = {
 	name: 'Arun BM',
 	mark: 'അരുൺ',
 	url: 'https://ad714.github.io',
-	line: 'Full-stack developer. I get live data out of places that never meant to give it up.',
+	line: 'Full-stack developer. I build and run live products people actually use.',
 	description: 'Arun BM, full-stack developer in Kollam, Kerala. Live-data systems in React, TypeScript, Python and React Native.',
 	facts: [
 		['Now', 'Full Stack Developer, Snapshareai'],
