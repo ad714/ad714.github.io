@@ -39,7 +39,7 @@ To a player it is two numbers and a scorecard. Underneath is a full match engine
 
 ## Solo mode reads you
 
-Players think they pick numbers at random. They don't: openers repeat, some climb one step at a time, bowlers lean on six, and pressure in a chase changes what people pick. The solo bot learns each player's habits from their recent matches, on top of a population profile rebuilt from live play, and uses it at Easy, Medium and Hard. On 37,823 real labelled balls it calls the next ball-by-ball digit 22.6% of the time for batters and 38.3% for bowlers, against 16.7% for a blind guess.
+Players think they pick numbers at random. They don't: openers repeat, some climb one step at a time, bowlers lean on six, and pressure in a chase changes what people pick. The solo bot learns each player's habits from their recent matches, on top of a population profile rebuilt from live play, and uses it at Easy, Medium and Hard. I built a benchmark on 37,823 real labelled balls that scores its predictions by accuracy and log-loss, using only what the bot could know before each ball.
 
 ## Watching how it is used
 
