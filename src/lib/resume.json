@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-21",
+	"updated": "2026-12-22",
 	"sections": [
 		{
 			"title": "Summary",
@@ -139,7 +139,7 @@
 							"detail": ""
 						},
 						{
-							"text": "Solo mode reads each player: it learns their digit habits from recent matches over a population prior refreshed from live play (Easy, Medium, Hard). On 37,823 labelled balls it predicts the next ball-by-ball digit 22.6% of the time for batters and 38.3% for bowlers, vs 16.7% blind.",
+							"text": "Solo mode reads each player: it learns their digit habits from recent matches over a population prior refreshed from live play (Easy, Medium, Hard). Built a benchmark on 37,823 labelled balls that scores its predictions by accuracy and log-loss, using only what the bot could know before each ball.",
 							"date": "",
 							"detail": ""
 						},
